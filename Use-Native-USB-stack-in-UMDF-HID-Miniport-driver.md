@@ -13,4 +13,4 @@ Specify `NativeUSB` dispatcher instead of `WinUsb`.
 	UmdfKernelModeClientPolicy=AllowKernelModeClients
 	UmdfFileObjectPolicy=AllowNullAndUnknownFileObjects
 	UmdfMethodNeitherAction=Copy
-UmdfFsContextUsePolicy=CanUseFsContext2
+        UmdfFsContextUsePolicy=CanUseFsContext2
