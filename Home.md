@@ -1,1 +1,1 @@
-Welcome to the mac-precision-touchpad wiki!
+Project wiki has been migrated to [Azure DevOps](https://ligstd.visualstudio.com/Apple%20PTP%20Trackpad/_wiki/).
